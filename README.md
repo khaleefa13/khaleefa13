@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 - Exploring Cybersecurity 💻<br>- Fullstack Developer - 👨🏼‍💻<br>- Part of @amikomjogja 
 
 
